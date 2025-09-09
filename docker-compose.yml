@@ -10,7 +10,7 @@ services:
       - mongo
   mongo:
     image: mongo:6
-    container_name: mongo-express-users
+    container_name: users
     restart: unless-stopped
     ports:
       - "27017:27017"
